@@ -16,4 +16,10 @@ One example is **[event]**. Following the release of **[object]**, there was con
 
 ***
 
-The preceding paragraph is ‘nonconfrontational’ in the way that it does not reference objects by name, but only by entity type. This syntax-level description of an event cannot be incorporated into confrontationalist dynamics unless it is ‘unmasked’ to provide the specific nouns. During the act of reading, a reader may indeed interpret the text in this way: however much like both ‘play acting’ (a game) and ‘role play’ (a technique to stimulate empathy), it is natural to imagine specific ‘solutions’ to fill in the ambiguous masked elements.
+The preceding paragraph is ‘nonconfrontational’ in the way that it does not reference objects by name, but only by entity type. This syntax-level description of an event cannot be incorporated into confrontationalist dynamics unless it is ‘unmasked’ to provide the specific nouns.
+
+During the act of reading, a reader may indeed interpret the text in this way: however much like both ‘play acting’ (a game) and ‘role play’ (a technique to stimulate empathy), it is natural to imagine specific ‘solutions’ to fill in the ambiguous masked elements.
+
+However the reader will be more amenable to alternative readings given the ambiguity (i.e. they will keep an open mind, and be more likely to consider general principles when prompted to think in categories rather than grounded entities).
+
+The challenge in writing such abstracted texts is to retain sufficient generality that there is no clear ‘solution’ that can be guessed from the constraints of the text itself (i.e. the grounding cannot be deduced to ‘cheat’ and determine a single grounded reading from the general categories).
