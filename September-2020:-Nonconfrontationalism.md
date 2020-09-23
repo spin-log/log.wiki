@@ -10,4 +10,8 @@ I propose that both of these can be equally pernicious to public life, in the wa
 
 In the following section, redacted details are marked as **[ENTITY TYPE]**.
 
-One example is **[event]**. Following the release of **[object]**, there was controversy around its **[attribute]** i.e. around the provision of a derogatory name to the **[object]**. The surface-level **[attribute]** was taken to be _representative_ of a deeper individualised guilt.
+——-
+
+One example is **[event]**. Following the release of **[object]**, there was controversy around its **[attribute]** i.e. around the provision of a derogatory name to the **[object]**. The surface-level **[attribute]** was taken to be _representative_ of a failure to cultivate inclusivity in the organisation, however this was judged on a cursory familiarity with surface-level attributes not personal familiarity with those involved, and indeed was refuted by those who had been ‘written out’ of the surface-level narrative.
+
+—--
